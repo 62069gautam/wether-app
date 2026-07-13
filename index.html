@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <div class="weather-box">
+
+            <h1>🌦 Weather App</h1>
+
+            <div class="search-box">
+
+                <input
+                    type="text"
+                    id="cityInput"
+                    placeholder="Enter City Name">
+
+                <button id="searchBtn">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+
+            </div>
+
+            <div class="weather-info">
+
+                <h2 id="cityName">City Name</h2>
+
+                <img
+                    id="weatherIcon"
+                    src=""
+                    alt="Weather Icon">
+
+                <h1 id="temperature">--°C</h1>
+
+                <h3 id="description">Weather</h3>
+
+                <div class="details">
+
+                    <div class="card">
+
+                        <i class="fa-solid fa-water"></i>
+
+                        <h4>Humidity</h4>
+
+                        <p id="humidity">--%</p>
+
+                    </div>
+
+                    <div class="card">
+
+                        <i class="fa-solid fa-wind"></i>
+
+                        <h4>Wind</h4>
+
+                        <p id="wind">-- km/h</p>
+
+                    </div>
+
+                    <div class="card">
+
+                        <i class="fa-solid fa-gauge-high"></i>
+
+                        <h4>Pressure</h4>
+
+                        <p id="pressure">----</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
